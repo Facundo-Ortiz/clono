@@ -1,0 +1,25 @@
+a- ¿Cuál es el atajo de teclado con el que se abre la terminal?
+
+b- Al utilizar el comando 'mkdir', ¿cuál es la diferencia entre escribir el nombre de la carpeta entre comillas y no hacerlo? ¿Qué pasa cuando utilizo espacios?
+Ejemplo: $ mkdir carpeta sin título 
+$ mkdir "carpeta sin título"
+
+c- Explicar la diferencia entre el comando 'mv' y el comando 'cp'. ¿Qué hace cada uno?
+
+d- ¿Cuál es la forma correcta de ejecutar el comando 'cat'? ¿Qué sucede si no lo ejecuto bien?
+
+e- ¿Qué significa el caracter ^ en nano?
+
+f- ¿Cuál es la diferencia mayor entre la interfaz gráfica y la terminal de comandos?
+
+A)El atajo es CTRL+ALT+T
+
+B)En si no ahy diferencia solo la hay cuando hay espacios, las comillas entran en juego cuando hay espacios haciendo una sola carpeta en vez de 2 o lo espacios que hayas usado en cada palabra.
+
+C)El comando mv mueve el archvio que hayas puesto al lado dejando un espacio ovbiamente mientras que el cp hace una copia de ese archivo 
+
+D)La forma correcta de usar el "cat" es usa cat espacio y el nombre de un archivo y si no pones el archivo se traba toda la terminal obligandote a abrir otra.
+
+E)El caracter "^" significa Control, este nos ayuda a hacer comandos como ^O para guardar ^X para salir etc..
+
+F)La mayor diferencia vendria a ser que la interfaz grafrica muestra lo que es imagenes, videos y la terminal de comandos es mas para la gente que pograma ya que desde ahí se puede ver mas detalladamente los archivos, caprpetas y muchas mas cosas. uno muestra de mas y otro lo necesario.
