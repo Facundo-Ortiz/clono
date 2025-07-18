@@ -1,0 +1,13 @@
+a- ¿para qué utilizamos git remote add origin? qué pasa si no lo utilizamos?
+b- si bien ambos entran en el paso a paso del guardado, ¿cuál es la diferencia entre git add y git push?
+c- ¿cuáles son los estados (3 colores) que puede tener un archivo?
+d- ¿cuál es la diferencia entre rmdir y rm -r?
+e- ¿con qué comando volvemos una carpeta hacia atrás?
+
+A-Utilizamos ese comando para añadir una url, de preferencia tu repositorio, si no lo utilizamos no sale un error
+
+B-Git add añade la carpeta para comitear y git push lo manda al repositroio 
+
+C-Los colores que pueden tener los arcivos son Verde, Rojo y Gris
+
+E-Para volver a una carpeta atras usamos el comando "cd .."

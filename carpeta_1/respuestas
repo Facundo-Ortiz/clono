@@ -1,7 +1,0 @@
-A) El comando pwd sirve para generar una rama de dirrecion de una carpeta
-B) La diferencia es que tocuh sirve para crear archivos y mkdir sirve para crear carpetas
-C) Git nos sirve para programadores poder hacer los comandos mas faciles y tambien para compartir en la nube con otras personas.
-D) El comitt es un comando de github para guardar cambios permanentes en los repositorios osea de los codigos o del proyecto echo por varias personas y tambien sirve como medio de dejar un mensaje para que los demas sepan que es lo que hiciste en los ultimos cambios del repositorio
-E) El git remote add origin sirve para agregar nuestro link de github osea el repositorio donde queres que vayan los archivos ya enviados o carpetas o algun proyecto. Si no lo usamos el git remote add origin puede suceder que estemos enviando a otro repositorio los archivos o carpetas y perdamos los archivos.
-F) El tab en la terminal sirve para autocompletar los nombres de los archivos o carpetas, lo cual es util ya que evitamos perder tiempo en escribir el nombre del archivo o carpeta y ahorramos mas tiempo en solo tocar tab
-
